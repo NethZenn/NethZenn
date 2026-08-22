@@ -35,7 +35,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ```
 
-# N E T H Z E N N
+# NETHMAYDOMBON
 
 ### `// aspiring full-stack developer`
 
@@ -52,7 +52,6 @@ Name        : Neth
 Location    : Cambodia 🇰🇭
 Focus       : Full-Stack Development
 Currently   : Building shit & learning
-Status      : █████████░ 90% coffee
 ```
 
 ### `> tech_stack`
@@ -63,29 +62,12 @@ CSS        ██████████████████░░
 JavaScript ████████████████░░░░
 React      ██████████░░░░░░░░░░
 Python     ████████░░░░░░░░░░░░
-Git        ████████████░░░░░░░░
 ```
 
-### `> projects`
-
-🎬 **Movie List**  
-Random movie picker using the TMDB API.
-
-🌐 **More coming...**
-
-```text
-[████████████████████████████████] BUILDING
-```
-
-### `> currently_learning`
-
-`JavaScript` · `React` · `Python` · `APIs` · `Backend`
-
----
 
 <div align="center">
 
-### `「 build • break • fix • repeat 」`
+### `「 build • break • fix • slkemnekeng 」`
 
 **Thanks for stopping by. 🗿**
 
