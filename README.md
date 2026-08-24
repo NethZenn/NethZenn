@@ -45,7 +45,7 @@
 
 ---
 
-### `> whoami`
+### `> whoisAhNeth`
 
 ```text
 Name        : Neth
