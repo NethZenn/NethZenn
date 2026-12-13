@@ -67,8 +67,8 @@ Python     ████████░░░░░░░░░░░░
 
 <div align="center">
 
-### `「 build • break • fix • slkemnekeng 」`
+### `「 build • break • fix • juktnam 」`
 
-**Thanks for stopping by. 🗿**
+**Thanks for stopping by. 👀**
 
 </div>
