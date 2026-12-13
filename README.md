@@ -39,7 +39,7 @@
 
 ### `// aspiring full-stack developer`
 
-🇰🇭 **KhmerSide** · 💻 **Code** · 🎮 **Games** · ❤ **Sl_ss_ke**
+
 
 </div>
 
